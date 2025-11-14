@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-image: url('/images/brooke.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        table {
+            width: 80%;
+            max-width: 800px;
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-top: 10%;
+            margin-bottom: 10%;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        th,
+        td {
+            padding: 15px;
+            
+        }
+
+        th {
+            background-color: rgb(204, 15, 56);
+            color: white;
+        }
+
+        td img {
+            width: 100px;
+            height: 100px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .recipe-details {
+            display: none;
+        }
+
+        .recipe-details.active {
+            display: table-row;
+        }
+    </style>
+</head>
+
+<body>
+    <table>
+        <tr>
+            <th></th>
+            <th>Recipe Name</th>
+            <th>Calories</th>
+            <th>Carbs</th>
+            <th>Fat</th>
+            <th>Protein</th>
+        </tr>
+        <tr class="recipe-row">
+            <td>
+                <img src="/images/tomato_and_cheese_wrap.jpg" alt="Tomato & Cheese Wrap">
+            </td>
+            <td>Tomato & Cheese Wrap</td>
+            <td>302</td>
+            <td>29g</td>
+            <td>16g</td>
+            <td>11g</td>
+        </tr>
+        <tr class="recipe-details">
+            <td colspan="6">
+                <pre>
+                    <h4>Ingredients:</h4>
+                    - Tortillas: 1 tortilla (46 grams)
+                    - Mayonnaise: 1 tbsp (14.7 grams)
+                    - Tomatoes: 3 slices, medium (60 grams)
+                    - Lettuce: 1/2 cup shredded (36 grams)
+                    - Cheddar cheese: 1 oz (28.4 grams)
+
+                    <h4>Recipe:</h4>
+                    Step 1: Lightly spread mayo on tortilla shell.
+                    Step 2: Cut tomatoes however you like them.
+                    Step 3: Layer ingredients, spreading them over the tortilla.
+                    Step 4: Tuck up about an inch the side of the shell you've decided is the bottom and roll up wrap.
+
+                    <em>Enjoy!</em>
+                </pre>
+            </td>
+        </tr>
+        <!-- Repeat the same structure for other recipes -->
+    </table>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            var recipeRows = document.querySelectorAll(".recipe-row");
+
+            recipeRows.forEach(function (row) {
+                row.addEventListener("click", function () {
+                    var detailsRow = this.nextElementSibling;
+                    detailsRow.classList.toggle("active");
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

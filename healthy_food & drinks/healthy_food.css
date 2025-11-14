@@ -1,0 +1,86 @@
+body { 
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+    width: 100%;
+    max-height: 100vh;
+    
+}
+.container{
+  margin-top: 10%;
+  margin-right: 5%;
+  margin-left: 15%;
+  background-color: aliceblue;
+}
+.card {
+    background-color: rgb(204, 15, 56);
+    color: white;
+    margin-bottom: 10px;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+   padding: 8px;
+   margin-left: 10%;
+
+}
+
+.col {
+    flex: 1;
+    text-align: center;
+}
+
+
+
+
+.flex-container-1 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+    
+}
+
+.Ingredients , .Recepie  {
+    font-size: 17px;
+    font-family: Cherry Swash;
+    font-weight: 500;
+    font-style: normal;
+    line-height: 7mm;
+   
+}
+
+.Ingredients h4 , .Recepie h4 {
+    color: rgb(53, 14, 68);
+  
+}
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+    padding: 8px;
+}
+
+.flex-container-1:hover .dropdown-content {
+    display: block;
+    width:75%;
+}
+
+
+/* Style for the :target pseudo-class */
+.flex-container-1:target .dropdown-content {
+    display: block;
+}
+ .inside-pre{
+      font-size: 17px;
+      font-family:Cherry Swash;
+      font-weight:500;
+      font-style:normal;
+      line-height: 7mm;
+    }

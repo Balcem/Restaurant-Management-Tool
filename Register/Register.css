@@ -1,0 +1,108 @@
+
+div {
+    margin-top: 0;
+}
+
+body {
+    background-image: url('../Images/blueberries.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.container {
+    width: 700px;
+    height: 400px;
+    margin:  10% 50%;
+    border-radius: 25px;
+    background-color: rgba(241, 224, 224, 0.884);
+    box-shadow: 0 0 17px #333;
+}
+
+.header1 {
+    text-align: center;
+    padding-top: 20px;
+   
+}
+
+.header1 h1 {
+    color: rgb(46, 11, 92);
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+
+
+.main input,
+.main button {
+    margin-left: 12px;
+    width: 300px;
+    height: 40px;
+    border: none;
+    outline: none;
+    padding-left: 10px;
+    box-sizing: border-box;
+    font-size: 15px;
+    color: #333;
+    margin-bottom: 30px;
+    border-radius: 25px;
+}
+
+
+.main button {
+    padding-left: 0;
+    background-color: #061e46;
+    letter-spacing: 1px;
+    font-weight: bold;
+    margin-bottom: 70px;
+    color: white;
+}
+
+.main button:hover {
+    box-shadow: 2px 2px 5px #555;
+    background-color: #7799d4;
+}
+
+.main input:hover {
+    box-shadow: 2px 2px 5px #555;
+    background-color: #ddd;
+}
+
+.main span {
+    position: relative;
+}
+
+.main i {
+    position: absolute;
+    left: 15px;
+    color: #333;
+    font-size: 16px;
+    top: 2px;
+}
+
+.error-text {
+    margin-left: 4mm;
+    color: red;
+    font-weight: bold;
+}
+
+.main label {
+    display: table-cell;
+    padding-left: 35px;
+    padding-bottom: 6px;
+}
+
+.row {
+    text-align: center;
+}
+
+.col {
+    display: inline-block;
+    width: 48%; /* Adjust as needed */
+}
+
+.text-center {
+    text-align: center;
+}

@@ -1,0 +1,78 @@
+     
+     nav {
+            background-color:white ;
+           
+            left: 0;
+            position: absolute;
+            top: 0;
+            width: 100%;
+            height: 12%;
+            display: flex; 
+       
+    }
+        
+        .logo{
+        text-decoration: none;
+        color: inherit;
+        display: flex;
+        align-items: center;
+        padding-top: 14px;
+        font-size: 26px;
+        text-align: left;
+        font-family: Cherry Swash;
+        font-weight: 400;
+        font-style: normal;
+
+        }
+       img {
+         margin-left: 25px;
+         margin-bottom: 10px;
+        margin-right: 10px;
+        }
+        span{
+            padding-right: 10px;
+        }
+        .dropdown  {
+        position: relative;
+        display: inline-block;
+        text-decoration: none;
+        padding-top: 39px ;
+        margin-left: 25px;
+        font-size: 20px;
+            
+            text-align: left;
+            font-family: Cherry Swash;
+            font-weight: 400;
+            font-style: normal;
+            color: rgb(149, 155, 153);
+    }
+    .Drinks{
+        padding-top: 40px ;
+        margin-left: 20px;
+        font-size: 20px;
+            text-align: left;
+            font-family: Cherry Swash;
+            font-weight: 400;
+            font-style: normal;
+            color: rgb(149, 155, 153);
+            text-decoration: none;
+    }
+    .dropdown-content {
+        display: none;
+    position: absolute;
+        background-color: rgba(230,231,233,0.7);
+        min-width: 160px;
+       
+    }
+    .dropdown-content a {
+    display: block;
+    padding: 10px;
+    text-decoration: none; 
+    color: #333; 
+}
+    .dropdown:hover .dropdown-content {
+        display: block; 
+    }
+    .dropdown-content a:hover {
+    background-color: #ddd;
+}

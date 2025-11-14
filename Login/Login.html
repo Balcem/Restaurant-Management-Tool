@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="Login.css">
+     <link rel="stylesheet" href="../navcss.css">
+    <script src="Login.js"></script>
+</head>
+
+<body>
+    <nav>
+
+             <a class="logo" href="../Home/Home.html">
+                <img src="../Images/pomme_nobg.png" alt="" style="width:60px;" class="rounded-pill" >
+                <span style="color: green;"   >Orderly</span> Restaurant
+            </a>
+            <div class="dropdown">
+                <a class="dropdown-link" >Browse Food &#9662;</a>
+                <div class="dropdown-content">
+                    <a href="../healthy_food & drinks/healthy_meals.html">Orderly meals</a>
+                    <a href="../healthy_food & drinks/healthy_dessert.html">Orderly dessert</a>
+                </div>
+            </div>
+            <a class="Drinks" href="../healthy_food & drinks/browse_drinks.html">Orderly drinks</a>
+        
+        
+        </nav>
+    <div class="container">
+        <div class="header1">
+            <h1>Login</h1>
+        </div>
+        <div class="main">
+            <form onsubmit="return validateForm()">
+                <span>
+                    <label for="username">Email:</label>
+                    <input type="text" id="username" name="_username" placeholder="Email" required />
+                </span>
+                <br>
+                <span>
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="_password" placeholder="Password" required />
+                </span>
+            
+                <center>
+                    <span style="font-size:15px;">Not a member? <a style="text-decoration: none;" href="../Register/Register.html">SignUp</a></span>
+                    <button type="submit" class="text-center" style="margin-top: 3mm;">Login</button> 
+                </center> 
+            </form>   
+        </div>
+    </div>
+</body>
+
+</html>
